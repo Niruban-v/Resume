@@ -12,7 +12,7 @@ I am currently expanding my expertise in **DevOps, Cloud Engineering, Infrastruc
 
 ### Current Resume
 
-**[Download Resume – DOCX](./Niruban_Resume.docx)**
+**[Download Resume – DOCX](./Niruban_V_Resume.pdf)**
 
 > ATS-friendly resume highlighting my IT infrastructure, technical support, cloud, automation, and DevOps experience.
 
